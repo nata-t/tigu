@@ -16,7 +16,8 @@
     "@nestjs/platform-express": "^11.0.0",
     "@repo/api": "*",
     "reflect-metadata": "^0.2.0",
-    "rxjs": "^7.8.1"
+    "rxjs": "^7.8.1",
+    "@repo/db": "*"
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.0",
